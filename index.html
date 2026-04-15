@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Skill Gap Analyzer</title>
+
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ICONS LINK -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- 🔹 NAVBAR (TOP) -->
+<nav class="navbar">
+    <h2>SkillGap AI</h2>
+    <ul>
+        <li>Home</li>
+        <li>Features</li>
+        <li>Analyze</li>
+        <li>Contact</li>
+    </ul>
+</nav>
+
+
+<!-- 🔹 HERO SECTION -->
+<section class="hero">
+
+    <div class="hero-text">
+        <h1>AI Resume Skill Gap Analyzer</h1>
+        <p>Analyze your resume and find missing skills instantly</p>
+        <button onclick="scrollToForm()">Get Started</button>
+    </div>
+
+    <div class="hero-image">
+        <img src="images/resume.png">
+    </div>
+
+</section>
+
+
+<!-- 🔹 FEATURES SECTION -->
+<section class="features">
+
+    <div class="card">
+        <i class="fas fa-brain"></i>
+        <h3>AI Analysis</h3>
+        <p>Detect missing skills quickly</p>
+    </div>
+
+    <div class="card">
+        <i class="fas fa-bolt"></i>
+        <h3>Fast Results</h3>
+        <p>Instant analysis in seconds</p>
+    </div>
+
+    <div class="card">
+        <i class="fas fa-chart-line"></i>
+        <h3>Career Growth</h3>
+        <p>Improve your resume</p>
+    </div>
+
+</section>
+
+
+<!-- 🔹 ANALYZER SECTION -->
+<section class="form-section" id="form">
+
+    <h2>Analyze Your Resume</h2>
+
+    <select id="jobRole">
+        <option>Software Developer</option>
+        <option>Data Analyst</option>
+        <option>AI Engineer</option>
+    </select>
+
+    <textarea id="resumeText" placeholder="Paste your resume here..."></textarea>
+
+    <button onclick="analyze()">Analyze</button>
+
+    <!-- RESULT -->
+    <div id="result">
+        <h3>Missing Skills:</h3>
+        <ul id="skillsList"></ul>
+
+        <!-- PROGRESS BAR -->
+        <div class="progress">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- 🔹 FOOTER -->
+<footer>
+    <p>© 2026 SkillGap AI | Developed by You</p>
+</footer>
+
+
+<!-- JS LINK (LAST) -->
+<script src="script.js"></script>
+
+</body>
+</html>   
